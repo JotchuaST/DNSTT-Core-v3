@@ -69,7 +69,7 @@ banner() {
   echo ""
   echo -e "${C_CYAN}${C_BOLD}╔════════════════════════════════════════════════════════════╗${C_RESET}"
   echo -e "${C_CYAN}${C_BOLD}║${C_RESET}                                                            ${C_CYAN}${C_BOLD}║${C_RESET}"
-  echo -e "${C_CYAN}${C_BOLD}║${C_RESET}    ${C_MAGENTA}${C_BOLD}◈  HexTunnel SlowDNS Manager  ◈${C_RESET}                      ${C_CYAN}${C_BOLD}║${C_RESET}"
+  echo -e "${C_CYAN}${C_BOLD}║${C_RESET}    ${C_MAGENTA}${C_BOLD}◈  HexCustom SlowDNS Manager  ◈${C_RESET}                      ${C_CYAN}${C_BOLD}║${C_RESET}"
   echo -e "${C_CYAN}${C_BOLD}║${C_RESET}        ${C_WHITE}DNSTT Server · v${SCRIPT_VERSION}${C_RESET}                            ${C_CYAN}${C_BOLD}║${C_RESET}"
   echo -e "${C_CYAN}${C_BOLD}║${C_RESET}        ${C_DIM}by ${SCRIPT_AUTHOR}${C_RESET}                              ${C_CYAN}${C_BOLD}║${C_RESET}"
   echo -e "${C_CYAN}${C_BOLD}║${C_RESET}                                                            ${C_CYAN}${C_BOLD}║${C_RESET}"
