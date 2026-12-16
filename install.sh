@@ -15,15 +15,15 @@ EXTRA_ARGS="${EXTRA_ARGS:-}"
 SRC_BIN="${SRC_BIN:-}"
 FORCE_DOWNLOAD="${FORCE_DOWNLOAD:-0}"
 
-BIN_BASE_URL="${BIN_BASE_URL:-https://github.com/therealaleph/dnstt/releases/latest/download}"
+BIN_BASE_URL="${BIN_BASE_URL:-https://raw.githubusercontent.com/JotchuaST/DNSTT-Core-v3/main}"
 BIN_URL_AMD64="${BIN_URL_AMD64:-${BIN_BASE_URL}/dnstt-server-amd64}"
 BIN_URL_ARM64="${BIN_URL_ARM64:-${BIN_BASE_URL}/dnstt-server-arm64}"
 
-SCRIPT_NAME="HexTunnel SlowDNS Manager"
-SCRIPT_VERSION="2.0.0"
-SCRIPT_AUTHOR="HexTunnel Team"
-SCRIPT_REPO="https://github.com/HexaCherry/SlowDNS"
-SCRIPT_CONTACT="@HexTunnel"
+SCRIPT_NAME="HexCustom SlowDNS Manager"
+SCRIPT_VERSION="3.0.0"
+SCRIPT_AUTHOR="Hex Applications - JotchuaDevz"
+SCRIPT_REPO="https://github.com/JotchuaST/DNSTT-Core-v3"
+SCRIPT_CONTACT="@pitogod"
 
 if [[ -t 1 ]]; then
   C_RESET=$'\033[0m'; C_BOLD=$'\033[1m'; C_DIM=$'\033[2m'
